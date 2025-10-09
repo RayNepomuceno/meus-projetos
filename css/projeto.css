@@ -12,12 +12,22 @@
     font-weight: normal;
     font-style: normal;
 }
+:root {
+  --primary-color: #007B8A;       /* Azul Petróleo */
+  --accent-color: #FF8A80;        /* Coral Suave */
+  --background-color: #F5F5F5;    /* Cinza Claro */
+  --secondary-bg: #A8E6CF;        /* Verde Menta */
+  --text-color: #333333;          /* Texto principal */
+  --text-muted: #B0BEC5;          /* Texto secundário */
+  --white: #FFFFFF;
+}
+
 body{
     font-family: 'roboto', Arial, sans-serif;
 }
 .nav{
 
-    background-color: black;
+    background-color: var(--primary-color);
     height: 80px;
     width: 100%;
     display: flex;
@@ -34,11 +44,12 @@ body{
 .nav-list a{
     padding: 20px;
     text-decoration: none;
-    color: bisque;
+    color: var(--white)
 }
 
 .nav-list a:hover{
-    color: aliceblue;
+    color: var(--accent-color)
+
 }
 
 /* FIM NAV*/
@@ -47,7 +58,8 @@ body{
 
 .main{
     width: 100%;
-    background-color: rgb(243, 238, 238);
+    background-color: #F5F5F5;
+
     height: calc(100vh - 80px);
     
 }
@@ -55,7 +67,7 @@ body{
 
 .main{
     width: 100%;
-    background-color: #c8c8c8;
+    background-color: #F5F5F5;
     height: calc(100vh - 80px);
     display: flex;
     background-image: url("../img/programador.png");
@@ -63,26 +75,26 @@ body{
     padding-left: 10%;
 }
 .main h1{
-    color: #fff;
+    color:#F5F5F5;
     font-size: 54px;
 }
 
 .main p{
     font-size: 26px;
     font-style: italic;
-    color: #1e96fc;
+    color: #A8E6CF;
     margin-top: 10px;
     margin-bottom: 35px;
 }
 
 .call-to-action{
     cursor: pointer;
-    background-color: #fff;
+    background-color: var(--accent-color);
     border: 0;
-    padding: 14px;
-    border-radius: 4px;
+    padding: 15px;
+    border-radius: 6px;
     font-weight: bold;
-     transition: 0.9s;
+    transition: 0.9s;
 }
 
 .call-to-action:hover{
@@ -94,13 +106,9 @@ body{
 /* INICIO SOBRE */
 
 .sobre{
-    background-color: #fff;
+    background-color: var(--text-muted);
     width: 100%;
-    padding-left: 10%;
-    padding-right: 10%;
-    padding-bottom: 80px;
-    padding-top: 80px;
-
+    padding: 10% 10% 80px 80px;
     display: flex;
     align-items: center;
     justify-content: space-between;
